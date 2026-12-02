@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>"Final Project"</title>
+    <link rel="stylesheet" href="style.css" />
+    <!--importing p5.js library-->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+    <!--importing threeJS-->
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+
+      }
+    }
+    </script>
+    <!--type module thing is cause im importing as three not just reg p5-->
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div id="temp-buttons">
+      <button id="btn-add-cube">+ Cube</button>
+      <button id="btn-add-text">+ Text</button>
+      <button id="btn-add-image">+ Image</button>
+      <button id="btn-delete">Delete Selected</button>
+      <button id="btn-export">Export PNG</button>
+    </div>
+<!-- ------------------------------------------ -->
+
+    <div id="selection-panel" style="display: none;">
+      <h4 id="panel-title">Selected Item</h4>
+
+      <!-- Shape-specific controls -->
+      <div id="shape-controls">
+        <label>Color: <input type="range" id="shape-color-slider" min="0" max="360" value="240"></label>
+        
+        <div id="shape-style-buttons">
+          <button data-style="flat">Flat</button>
+          <button data-style="shiny">Shiny</button>
+          <button data-style="glow">Glow</button>
+          <button data-style="wireframe">Wireframe</button>
+          <button data-style="wireframe-glow">Wireframe Glow</button>
+        </div>
+      </div>
+    </div>
+    </div>
+<!-- ------------------------------------------ -->
+    
+    <canvas id="canvas"></canvas>
+  </body>
+</html>

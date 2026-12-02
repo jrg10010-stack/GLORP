@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #222; /* dark background so you can see the paper edges */
+}
+
+canvas {
+  height: 90vh; /* takes up 90% of screen height */
+  aspect-ratio: 8.5 / 11; /* locks width to match 8.5x11 paper */
+  background-color: #ffffff; /* white paper */
+}
